@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*firebase-adminsdk*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
